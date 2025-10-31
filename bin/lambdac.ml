@@ -1,6 +1,5 @@
 (* A simple lexer for lambda calculus interpreter, wild.
-By Jenny Vermeltfoort, s3787494, Leiden University. 
-Assignment: 2, Group: 34 *)
+By Jenny Vermeltfoort, Leiden University. *)
 
 type token_type =
   | LEFT_PARENTHESIS
