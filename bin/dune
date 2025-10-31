@@ -1,0 +1,7 @@
+(executable
+ (public_name lambdac)
+ (name lambdac))
+
+(env
+ (dev
+  (flags :standard -warn-error -32-39-26-27)))
